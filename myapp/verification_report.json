@@ -1,0 +1,83 @@
+{
+  "total": 15,
+  "passed": 14,
+  "failed": 1,
+  "success_rate": "93.3%",
+  "tests": [
+    {
+      "name": "正常用户名和密码",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "全空格用户名",
+      "passed": true,
+      "message": "验证通过: 1 validation error for LoginRequest\nusername\n  Value error, 用户名不能为空或全空格 [type=value_error, input_value='   ', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.4/v/value_error"
+    },
+    {
+      "name": "全空格密码",
+      "passed": true,
+      "message": "验证通过: 1 validation error for LoginRequest\npassword\n  String should have at least 6 characters [type=string_too_short, input_value='   ', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.4/v/string_too_short"
+    },
+    {
+      "name": "中文用户名",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "用户名长度不足",
+      "passed": true,
+      "message": "验证通过: 1 validation error for LoginRequest\nusername\n  String should have at least 3 characters [type=string_too_short, input_value='ad', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.4/v/string_too_short"
+    },
+    {
+      "name": "密码长度不足",
+      "passed": true,
+      "message": "验证通过: 1 validation error for LoginRequest\npassword\n  String should have at least 6 characters [type=string_too_short, input_value='adm', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.4/v/string_too_short"
+    },
+    {
+      "name": "密码哈希和验证",
+      "passed": false,
+      "message": "验证失败: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])"
+    },
+    {
+      "name": "token生成",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "连接池配置",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "连接池状态打印频率",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "日志轮转配置",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "压测脚本存在",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "压测脚本结构",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "日志配置文件存在",
+      "passed": true,
+      "message": "验证通过"
+    },
+    {
+      "name": "日志文件可写",
+      "passed": true,
+      "message": "验证通过"
+    }
+  ]
+}
